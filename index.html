@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<title>Verificare Varsta</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.popup {
+    background: #1c1c1c;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+button {
+    padding: 12px 25px;
+    margin: 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.da {
+    background-color: #28a745;
+    color: white;
+}
+
+.nu {
+    background-color: #dc3545;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="popup">
+    <h2>Ai 18 ani sau mai mult?</h2>
+    <button class="da" onclick="acces()">DA</button>
+    <button class="nu" onclick="blocat()">NU</button>
+</div>
+
+<script>
+function acces() {
+    window.location.href = "https://sites.google.com/view/pokerromania-ro/acasa/introducere";
+}
+
+function blocat() {
+    document.body.innerHTML = "<h1 style='color:white;text-align:center;margin-top:20%;'>Acces interzis</h1>";
+}
+</script>
+
+</body>
+</html>
